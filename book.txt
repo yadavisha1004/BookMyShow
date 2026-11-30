@@ -1,8 +1,0 @@
-hello 
-clone add git
-git clone repo-link
-git checkout -b new-feature
-# write code
-git add .
-git commit -m "Added feature"
-git push origin new-feature
